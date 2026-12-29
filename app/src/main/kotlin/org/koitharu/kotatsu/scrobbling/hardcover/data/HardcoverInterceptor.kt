@@ -8,7 +8,7 @@ import org.koitharu.kotatsu.scrobbling.common.domain.ScrobblerAuthRequiredExcept
 import org.koitharu.kotatsu.scrobbling.common.domain.model.ScrobblerService
 import java.net.HttpURLConnection
 
-private const val USER_AGENT_HARDCOVER = "Kotatsu-Redo/1.0 (Android; https://github.com/Kotatsu-Redo/Kotatsu-Redo)"
+private const val USER_AGENT_HARDCOVER = "Sayuki/1.0 (Android; https://github.com/darstark/Kotatsu-Redo)"
 private const val JSON = "application/json"
 
 class HardcoverInterceptor(private val storage: ScrobblerStorage) : Interceptor {
