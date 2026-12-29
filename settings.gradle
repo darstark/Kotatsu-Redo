@@ -30,3 +30,14 @@ dependencyResolutionManagement {
 
 include ':app'
 rootProject.name = "Kotatsu"
+
+// Build the parsers from a local checkout (../kotatsu-parsers-redo) instead of the JitPack artifact,
+// so sources added there (such as ZonaTMO) are part of the app. Without that folder, JitPack is used as before.
+def localParsers = file('../kotatsu-parsers-redo')
+if (localParsers.isDirectory()) {
+	includeBuild(localParsers) {
+		dependencySubstitution {
+			substitute module('com.github.clquwu:kotatsu-parsers-redo') using project(':')
+		}
+	}
+}
