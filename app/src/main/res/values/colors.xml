@@ -19,6 +19,8 @@
 	<color name="dim_lite">#66000000</color>
 	<color name="warning">#E65100</color>
 	<color name="launcher_background">#FFFFFF</color>
+	<!-- The paper of the Sayuki icon drawing, around it in the adaptive icon and the splash screen. -->
+	<color name="sayuki_icon_background">#EFEFF0</color>
 	<color name="common_green">#388E3C</color>
 	<color name="common_red">#D32F2F</color>
 

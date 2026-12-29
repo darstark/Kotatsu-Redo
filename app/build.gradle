@@ -54,9 +54,9 @@ android {
 		applicationId 'io.github.darstark.sayuki'
 		minSdk = 23
 		targetSdk = 37
-		versionCode = 2054
+		versionCode = 2055
 		// Sayuki's own numbering, compared by the in-app updater with the tags of its GitHub releases.
-		versionName = '1.0.0'
+		versionName = '1.0.1'
 		generatedDensities = []
 		ndk {
 			// ARM only. x86 and x86_64 devices - Intel Chromebooks, emulators, BlueStacks - run these
